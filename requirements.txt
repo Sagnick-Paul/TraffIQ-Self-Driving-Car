@@ -1,0 +1,10 @@
+opencv-contrib-python
+numpy
+scipy
+matplotlib
+onnxruntime
+python-socketio==4.6.0
+python-engineio==3.13.2
+eventlet
+Flask
+Flask-SocketIO==4.3.1
